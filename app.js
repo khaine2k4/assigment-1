@@ -1,1 +1,5 @@
-"// init project" 
+function showHello() {
+    console.log("xin chào");
+}
+
+showHello();
